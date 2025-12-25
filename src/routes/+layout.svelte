@@ -51,7 +51,6 @@
           <div class="dropdown-menu show p-2 mt-2 shadow-lg border-0" 
                transition:fly={{ y: -10, duration: 300 }}
                style="border-radius: 15px; position: absolute; left: 0;">
-            <p class="small text-center text-muted mb-2">Select Amount</p>
             <div class="d-grid gap-2">
               {#each donationAmounts as amount}
                 <a 
