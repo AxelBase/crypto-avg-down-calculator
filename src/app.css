@@ -1,0 +1,87 @@
+/* src/app.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --primary-color: #256D7B;
+  --primary-light: #3a8a99;
+  --primary-dark: #1a4d57;
+  --accent-color: #e0f2f1;
+  --text-dark: #2c3e50;
+  --white: #ffffff;
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  --glass: rgba(255, 255, 255, 0.8);
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top right, #f0fafa 0%, #ffffff 100%);
+  color: var(--text-dark);
+  min-height: 100vh;
+  padding-bottom: 80px; /* Space for fixed footer */
+  scroll-behavior: smooth;
+}
+
+/* Bubbly Buttons & Elements */
+.btn-bubbly {
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 50px;
+  padding: 10px 25px;
+  border: none;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 15px rgba(37, 109, 123, 0.3);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-bubbly:hover {
+  transform: scale(1.05) translateY(-2px);
+  background-color: var(--primary-light);
+  color: white;
+  box-shadow: 0 8px 20px rgba(37, 109, 123, 0.4);
+}
+
+/* Glassmorphism Navbar */
+.custom-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 15px 0;
+  box-shadow: var(--shadow);
+}
+
+/* Form Styling */
+.calculator-card {
+  background: white;
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--accent-color);
+}
+
+.form-control {
+  border-radius: 12px;
+  border: 2px solid #eee;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(37, 109, 123, 0.1);
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
